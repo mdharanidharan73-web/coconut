@@ -1,0 +1,6 @@
+{
+  "name": "Madesh Bill Maker",
+  "description": "Offline Android coconut catering billing, PDF invoice generator, customer manager, and payment tracker for Madesh Tender Coconut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
